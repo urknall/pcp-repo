@@ -3,5 +3,5 @@ Description:    RemotePi Board support for pCP
 Version:        2026.12.31
 Author:         urknall
 Copying-policy: MIT
-Size:           4.0K
+Size:           8.0K
 Comments:       Built from src/pkgroot; repo path /repo/17.x/aarch64/tcz/
