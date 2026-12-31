@@ -1,0 +1,7 @@
+Title:          urknall-pcp-jivelite-custom-keytable
+Description:    Custom kernel Jivelite keytable keymap
+Version:        2026.12.31
+Author:         urknall
+Copying-policy: MIT
+Size:           4.0K
+Comments:       Built from src/pkgroot; repo path /repo/17.x/armhf/tcz/
